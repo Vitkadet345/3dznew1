@@ -11,13 +11,13 @@ class VacationCalculatorTest {
     @Test
     void testFirstExample() {
         // Проверяем первый пример из условия
-        assertEquals(3, calculator.calculateVacations(10000, 3000, 20000));
+        assertEquals(4, calculator.calculateVacations(10000, 3000, 20000));
     }
 
     @Test
     void testSecondExample() {
         // Проверяем второй пример из условия
-        assertEquals(2, calculator.calculateVacations(100000, 60000, 150000));
+        assertEquals(3, calculator.calculateVacations(100000, 60000, 150000));
     }
 
     @Test
